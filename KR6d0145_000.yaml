@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6d0145/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 六妙法門
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1917.xml
+    old_id: T46n1917
+hash: sha256:48e42e4abeecce64b0a66d6a07342277aba6fb8e443aa1ea4e457c35354661a9

@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6d0145/v1
+canonical_location: https://kanripo.org/bkk/KR6d0145/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 六妙法門
+  identifiers:
+    alt_id:
+    - T46n1917
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1917.xml
+    old_id: T46n1917
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0145_000.yaml, hash: 'sha256:48e42e4abeecce64b0a66d6a07342277aba6fb8e443aa1ea4e457c35354661a9'}
+  - {seq: 1, filename: KR6d0145_001.yaml, hash: 'sha256:df738f08464a8d7d0d3b7d905b91ed5b852acf726d0c8869d7afe6ca7ea8b061'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0145_001.markers.yaml, hash: 'sha256:e06ed5d76eafcd64fd8adfce2f9c5419a569bf7eaf98e72fb949a55632ec349a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0145_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 9707
+  label: 六妙法門
+  type: juan
+  level: 1
+hash: sha256:746f4f7f60a4fbfd4612e6601b81d49f34784ff834258ac417d7eb004b863037
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
